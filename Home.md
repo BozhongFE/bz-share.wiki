@@ -6,7 +6,7 @@
 
 静态内容配置
 ```html
-<div id="share>{"bzWebviewBtn":"0000"}</div>
+<div id="share">{"bzWebviewBtn":"0000"}</div>
 ```
 
 动态写入配置项
